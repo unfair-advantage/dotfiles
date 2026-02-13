@@ -1,0 +1,23 @@
+{
+  "logo": {
+    "source": "arch_small", // Change 'arch' to your distro
+    "padding": { "top": 1 }
+  },
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "kernel",
+    "uptime",
+    "packages",
+    "wm",
+    "cpu",
+    {
+      "type": "gpu",
+      "hideIntegrated": true // Logic: Filter iGPU out of detection
+    },
+    "memory",
+    "break",
+    "colors"               // Adds the color blocks (palette)
+  ]
+}

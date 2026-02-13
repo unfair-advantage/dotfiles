@@ -1,0 +1,64 @@
+# Font
+font_family      JetBrainsMono Nerd Font
+bold_font        auto
+italic_font      auto
+bold_italic_font auto
+font_size        14.0
+
+# Cursor
+cursor           #c4c3c2
+cursor_shape     block
+cursor_blink_interval 0
+
+# Background
+background              #13120d
+foreground              #c4c3c2
+background_opacity      1.0
+
+# Tabs
+tab_bar_edge top
+active_tab_foreground     #13120d
+active_tab_background     #c4c3c2
+inactive_tab_foreground   #c4c3c2
+inactive_tab_background   #13120d
+
+# Borders
+active_border_color    #c4c3c2
+inactive_border_color  #13120d
+bell_border_color      #3b4e42
+
+# Window padding (clean look)
+window_padding_width 8
+
+# Disable annoying stuff
+enable_audio_bell no
+visual_bell_duration 0.0
+confirm_os_window_close 0
+
+# Base 16 colors
+color0   #13120d
+color8   #6c6759
+
+color1   #3b4e42
+color9   #4F6858
+
+color2   #2e645d
+color10  #3E867D
+
+color3   #4b6458
+color11  #658676
+
+color4   #666f54
+color12  #899470
+
+color5   #2d6464
+color13  #3D8686
+
+color6   #536f6a
+color14  #6F948E
+
+color7   #98988d
+color15  #c4c3c2
+
+tab_bar_style powerline
+tab_bar_min_tabs 2
