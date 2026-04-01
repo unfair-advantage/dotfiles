@@ -1,317 +1,122 @@
+/* General resets and base typography */
 * {
-    font-family: "JetBrains Mono Nerd Font";
-    /*font-family: "JetBrainsMono Nerd Font";*/
-    font-weight: bold; 
-    font-size: 12px;
-}
-
-#custom-notification {
-  font-family: "JetBrains Mono Nerd Font";
-  font-size: 17px;
-  color: #A1BDCE;
-  margin: 2px 0px 0px 0px;
-}
-
-window#waybar {
-    background: #f3fffe; 
-  /*  border-radius: 15px; */
- /*  border: 2px solid #124323; */
-/* border: 0px solid #A1BDCE; */
-    border: 3px solid rgba(255, 255, 255, 0.1);
-    border-radius: 10px;
-}
-
-tooltip {
-        background: #232b32;
-        color: #abcdef;
-        font-size: 13px;
-        border-radius: 7px;
-        border: 2px solid #232b32;
-    }
-
-#workspaces {
-  margin: 0rem 0.5rem; 
-  padding: 0.3rem 0rem 0.3rem 0rem;
-  font-size: 0.8rem;
-}
- 
-#workspaces button {
-  background: alpha(#384248, 0.5);
-  /* border-radius: 1.5rem; */
-  margin: 0.1rem 0.2rem;
-  min-width: 1rem;
-  min-height: 10px;
-  color: transparent;
-  transition: all 0.3s cubic-bezier(0.77,0.00,0.175,1.00);
-  border-radius: 16px;
-}
- 
-#workspaces button.active {
-  min-width: 3rem;
-  min-height: 10px;
-  background: alpha(#A1BDCE, 1);
-  transition: all 0.3s cubic-bezier(0.77,0.00,0.175,1.00);
-  
-}
- 
-#workspaces button.empty {
-  background: alpha(#1d1b1b, 0.2);
-  transition: all 0.3s cubic-bezier(0.77,0.00,0.175,1.00);
-  min-height: 10px;
-
-}
- 
-#workspaces button:hover {
-  background: alpha(#c76b98, 1);
-  min-width: 2rem;
-  transition: all 0.3s cubic-bezier(0.77,0.00,0.175,1.00);
-}
- 
-#workspaces button.empty:hover {
-  background: alpha(#c76b98, 0.8);
-  min-width: 2rem;
-  transition: all 0.3s cubic-bezier(0.77,0.00,0.175,1.00);
-}
-
-#taskbar button {
+    text-shadow: none;
     box-shadow: none;
-	text-shadow: none;
-	font-size: 4px;
-    padding: 0px;
-    border-radius: 2px;
-    margin-bottom: 1px;
-    margin-left: 0px;
-    padding-left: 3px;
-    padding-right: 3px;
-    margin-right: 0px;
-    color: #A1BDCE;
-    animation: tb_normal 20s ease-in-out 1;
+    border: none;
+    border-radius: 0;
+    font-family: "Segoe UI", "Ubuntu", sans-serif;
+    font-weight: 600;
+    font-size: 12.7px;
+    color: #ffffff;
+}
+
+/* Main Bar - Black with 65% opacity as per original alpha */
+window#waybar {
+    background: rgba(26, 26, 26, 1);
+    border-top: 0px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Tooltips */
+tooltip {
+    background: rgba(0, 0, 0, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+tooltip label {
+    color: #ffffff;
+}
+
+/* OS / Menu Button */
+#custom-os_button {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 24px;
+    padding: 0 20px 0 12px;
+    transition: all 0.25s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+#custom-os_button:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Workspaces */
+#workspaces {
+    margin: 0 1.5px;
+}
+
+#workspaces button {
+    padding: 3px;
+    color: rgba(255, 255, 255, 0.3); /* Inactive state */
+    transition: all 0.25s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+#workspaces button.active {
+    color: #ffffff;
+    border-bottom: 3px solid #ffffff;
+}
+
+#workspaces button.focused {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+#workspaces button.urgent {
+    background: rgba(255, 0, 0, 0.4);
+    color: #ffffff;
+}
+
+#workspaces button:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+/* Taskbar / Window List */
+#taskbar button {
+    min-width: 130px;
+    border-bottom: 3px solid rgba(255, 255, 255, 0.3);
+    margin: 0 2px;
+    padding: 0 8px;
+    transition: all 0.25s cubic-bezier(0.165, 0.84, 0.44, 1);
 }
 
 #taskbar button.active {
-    background: #9780a9;
-    color: #A1BDCE;
-    margin-left: 3px;
-    padding-left: 10px;
-    padding-right: 10px;
-    margin-right: 3px;
-    animation: tb_active 20s ease-in-out 1;
-    transition: all 0.4s cubic-bezier(.55,-0.68,.48,1.682);
-    min-height: 10px; 
+    border-bottom: 3px solid #ffffff;
+    background: rgba(255, 255, 255, 0.1);
 }
 
 #taskbar button:hover {
-    background: #A1BDCE;
-    color: #A1BDCE;
-    animation: tb_hover 20s ease-in-out 1;
-    transition: all 0.3s cubic-bezier(.55,-0.68,.48,1.682);
+    border-bottom: 3px solid #ffffff;
+    background: rgba(255, 255, 255, 0.2);
 }
 
-#tray menu * {
-    min-height: 10px;
-    font-weight: bold;
-    font-size: 13px;
-    color: #9488e3;
+/* Hardware Modules */
+#cpu, #disk, #memory, #network, #language {
+    padding: 0 5px;
 }
 
-#tray menu separator {
-    min-height: 10px
+#temperature.critical {
+    color: #ff0000;
+    border-bottom: 3px dashed #ff0000;
 }
 
-#custom-spacer{
-opacity: 0.0;
-}
-#custom-smallspacer{
-opacity: 0.0;
+/* Tray and Indicators */
+#tray {
+    margin: 0 5px;
 }
 
-
-#custom-mouse{
-font-size: 14px;
-margin-bottom: 6px;
-background:  #161320;
+#tray > widget {
+    transition: all 0.25s cubic-bezier(0.165, 0.84, 0.44, 1);
 }
 
-#custom-power{
-    font-size: 15px;
-    color: #FFFFFF;
-    background:  rgba(22, 19, 32, 0.9);
-    margin: 6px 0px 6px 0px;
-    padding-left: 4px;
-    padding-right: 4px;
-    }
-
-#backlight{
-    color: #384343;
-    background: rgba(23, 23, 23, 0.0);
-    font-weight: normal;
-    font-size: 19px;
-    margin: 1px 0px 0px 0px;
-    padding-left: 0px;
-    padding-right: 2px;
- 
-}
-#bluetooth,
-#custom-cliphist{
-    color: #E6E7E7;
-    background:  #161320;
-    opacity: 1;
-    margin: 4px 0px 4px 0px;
-    padding-left: 4px;
-    padding-right: 4px;
- 
-}
-#battery{
-    font-weight: normal;
-    font-size: 22px;
-    color: #384343;
-    background:  rgba(23, 23, 23, 0.0);
-    opacity: 1;
-    margin: 0px 0px 0px 0px;
-    padding-left: 0px;
-    padding-right: 0px;
- 
+#tray > widget:hover {
+    background: rgba(255, 255, 255, 0.2);
 }
 
-#clock{
-    color: #f3fffe;
-    font-size: 15px;
-    font-weight: 900;
-    font-family: "JetBrains Mono Nerd Font";
-    /* background: rgba(23, 23, 23, 0.0); */
-    background-color: #abcdef;
-    opacity: 1;
-    margin: 4px 2;
-    padding-left: 10px;
-    padding-right: 10px;
-    /* border: 2px solid #232b32; */
-    border-radius: 16px;
-    
+#pulseaudio, #clock {
+    font-family: "JetBrainsMono Nerd Font";
+    padding: 0 5px;
+    transition: all 0.25s cubic-bezier(0.165, 0.84, 0.44, 1);
 }
 
-#pulseaudio{
-font-weight: normal;
-font-size: 18px;
-color: #384343;
-    background:  rgba(22, 19, 32, 0.0);
-    opacity: 1;
-    margin: 0px 0px 0px 0px;
-    padding-left: 3px;
-    padding-right: 3px;
-}
-#cpu{
-font-weight: normal;
-font-size: 22px;
-color: #915CAF;
-}
-#custom-led{
-background: #427287;
-color: #FFFFFF;
-margin-top: 7px;
-margin-bottom: 7px;
-padding-left: 6px;
-border-radius: 7px;
-margin-right: 6px;
-}
-#custom-gpuinfo,
-#custom-keybindhint,
-#language,
-#memory{
-font-weight: normal;
-font-size: 22px;
-color: #E4C9AF;
-}
-#mpris{
-color: white;
-animation: repeat;
-	animation-name: blink;
-	animation-duration: 3s;
-    animation-timing-function: linear;
-    animation-iteration-count: infinite;
-    animation-direction: alternate;
-}
-
-@keyframes blink {
-    to {
-        color: #4a4a4a;
-        
-    }
-}
-#network{
-color: #A1BDCE;
-font-weight: normal;
-font-size: 19px;
-padding-right: 0px;
-padding-left: 4px
-}
-#custom-notifications,
-#custom-spotify,
-#taskbar,
-#custom-theme,
-#custom-menu{
-color: #384343;
-background:  rgba(23, 23, 23, 0.0);
-margin: 0px 0px 0px 0px;
-    padding-left: 1px;
-    padding-right: 1px;
-    opacity: 0.1
-}
-#window{
-color: #A1BDCE;
-font-family: "Martian Mono";
-}
-#custom-rr_end {
-font-weight: normal;
-    color: #E8EDF0;
-    background:  rgba(23, 23, 23, 0.0);
-    opacity: 1;
-    margin: 0px 0px 0px 0px;
-    padding-left: 4px;
-    padding-right: 4px;
-  ;
-    
-}
-
-#backlight-slider slider,
-#pulseaudio-slider slider {
-  background: #abcdef;
-  background-color: transparent;
-  box-shadow: none;
-  margin-right: 7px;
-}
-
-#backlight-slider trough,
-#pulseaudio-slider trough {
-  margin-top: -3px;
-  min-width: 90px;
-  min-height: 10px;
-  margin-bottom: -4px;
-  border-radius: 8px;
-  background: #343434;
-}
-
-#backlight-slider highlight,
-#pulseaudio-slider highlight {
-  border-radius: 8px;
-  background-color: #abcdef;
-}
-
-#battery.charging, #battery.plugged {
-	color: #E8EDF0;
-	
-}
-
-#battery.critical:not(.charging) {
-    color: #952744;
-}
-
-#custom-expand {
-    min-width: 25px;
-    color: #A1BDCE;
-    font-size: 16px;
-}
-
-#group-minimized {
-    border-left: solid;
-    border-left-width: 0.5;
+#pulseaudio:hover, #clock:hover {
+    background: rgba(255, 255, 255, 0.2);
 }
